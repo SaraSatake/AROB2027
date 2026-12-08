@@ -32,7 +32,7 @@ python -m pip install "mesa==2.4.0" pygame
 The script expects **13 positional arguments**, in this exact order:
 
 ```text
-days_to_run clockDay evaporation followers EM-Volatility(mu) explorers plantsA plantsB plantsC plantsD nests hyenas crocodiles
+days_to_run clockDay evaporation EM-Volatility(mu) followers explorers plantsA plantsB plantsC plantsD nests hyenas crocodiles
 ```
 
 Example:
@@ -51,6 +51,7 @@ This command runs the model for 90 days and saves its standard output to `output
 | 1 | `days_to_run` | Number of simulated days. | `90` |
 | 2 | `clockDay` | Number of simulation clock steps per day. | `720` |
 | 3 | `evaporation` | Pheromone evaporation parameter used by the model. | `10` |
+| 3 | `EM-Volatility(mu)` | Enviromental Memory Volatility(mu) | `0.1` |
 | 4 | `followers` | Initial number of Follower hominins. | `10` |
 | 5 | `explorers` | Initial number of Explorer hominins. | `10` |
 | 6 | `plantsA` | Initial number of plant resources of type A. | `50` |
@@ -66,6 +67,12 @@ The default map path and grid dimensions are currently defined in `run_debug.py`
 ```python
 HominidsModel(10, 10, path="MapsCsv/basicMapWaterHole100x100.csv", ...)
 ```
+
+## Results
+
+The simulation output files associated with this paper are available here:
+
+[Download the simulation results](https://drive.google.com/file/d/1kV14vAKSVzWfAswiAtX9SBHHD8v4meEI/view?usp=sharing)
 
 📝 License
 
