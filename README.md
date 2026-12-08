@@ -51,16 +51,16 @@ This command runs the model for 90 days and saves its standard output to `output
 | 1 | `days_to_run` | Number of simulated days. | `90` |
 | 2 | `clockDay` | Number of simulation clock steps per day. | `720` |
 | 3 | `evaporation` | Pheromone evaporation parameter used by the model. | `10` |
-| 3 | `EM-Volatility(mu)` | Enviromental Memory Volatility(mu) | `0.1` |
-| 4 | `followers` | Initial number of Follower hominins. | `10` |
-| 5 | `explorers` | Initial number of Explorer hominins. | `10` |
-| 6 | `plantsA` | Initial number of plant resources of type A. | `50` |
-| 7 | `plantsB` | Initial number of plant resources of type B. | `50` |
-| 8 | `plantsC` | Initial number of plant resources of type C. | `50` |
-| 9 | `plantsD` | Initial number of plant resources of type D. | `50` |
-| 10 | `nests` | Initial number of nests. | `20` |
-| 11 | `hyenas` | Initial number of hyenas. Use `0` to disable them. | `0` |
-| 12 | `crocodiles` | Initial number of crocodiles. Use `0` to disable them. | `0` |
+| 4 | `EM-Volatility(mu)` | Enviromental Memory Volatility(mu) | `0.1` |
+| 5 | `followers` | Initial number of Follower hominins. | `10` |
+| 6 | `explorers` | Initial number of Explorer hominins. | `10` |
+| 7 | `plantsA` | Initial number of plant resources of type A. | `50` |
+| 8 | `plantsB` | Initial number of plant resources of type B. | `50` |
+| 9 | `plantsC` | Initial number of plant resources of type C. | `50` |
+| 10 | `plantsD` | Initial number of plant resources of type D. | `50` |
+| 11 | `nests` | Initial number of nests. | `20` |
+| 12 | `hyenas` | Initial number of hyenas. Use `0` to disable them. | `0` |
+| 13 | `crocodiles` | Initial number of crocodiles. Use `0` to disable them. | `0` |
 
 The default map path and grid dimensions are currently defined in `run_debug.py`:
 
