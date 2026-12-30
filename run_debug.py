@@ -37,12 +37,12 @@ def save_grid_as_csv(return_grid, filename="grid_table.csv"):
         writer = csv.writer(file)
         writer.writerows(table)
 
-turn_on_visualization = True
-turn_on_visualization_heatmap = True    
-turn_on_visualization_pheromone = True
-turn_on_visualization_dangerous_pheromone = True
+turn_on_visualization = False
+turn_on_visualization_heatmap = False    
+turn_on_visualization_pheromone = False
+turn_on_visualization_dangerous_pheromone = False
 
-num_executions = 1 
+num_executions = 10
 
 all_runs_calories = []
 all_runs_fruits = []
@@ -95,15 +95,15 @@ for run_id in range(num_executions):
     plantsC = int(sys.argv[9])
     plantsD = int(sys.argv[10])
 
-    nests = int(sys.argv[10])
-    hyenas = int(sys.argv[11])
-    crocodiles = int(sys.argv[12])
+    nests = int(sys.argv[11])
+    hyenas = int(sys.argv[12])
+    crocodiles = int(sys.argv[13])
 
     model = HominidsModel(10, 10, path='MapsCsv/basicMapWaterHole100x100.csv', number_hominids_followers=followers, number_hominids_explorers = explorers, number_plantsA=plantsA, number_plantsB = plantsB, number_plantsC = plantsC, number_plantsD = plantsD, number_nests=nests, number_hyenas=hyenas, number_crocodiles=crocodiles)
 
-    visualizationModel = Visualization(1280,720)
+    #visualizationModel = Visualization(1280,720)
 
-    visualizationModel.DrawPyGame(model, 0)
+    #visualizationModel.DrawPyGame(model, 0)
 
     listCarcass = []
     listPlants = []
@@ -164,7 +164,7 @@ for run_id in range(num_executions):
         EvaporatesDangerousPheromone(model,s,evaporation, mu)
 
         turn_on_visualization_heatmap = not turn_on_visualization_heatmap
-        visualizationModel.DrawPyGame(model, space_press_count)
+        #visualizationModel.DrawPyGame(model, space_press_count)
 
 
             
