@@ -72,7 +72,7 @@ HominidsModel(10, 10, path="MapsCsv/basicMapWaterHole100x100.csv", ...)
 
 The simulation output files associated with this paper are available here:
 
-[Download the simulation results](https://drive.google.com/file/d/1RBjDF_L59uFikuF6a2OGzpWIYNNsML2t/view?usp=sharing)
+[Download the simulation results](https://drive.google.com/file/d/1Xhkx0HMzbYVKD9yYLVlBEVkh3FRagmIa/view)
 
 📝 License
 
